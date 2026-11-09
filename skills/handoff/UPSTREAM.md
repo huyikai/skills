@@ -4,5 +4,5 @@
 - 上游路径: skills/productivity/handoff
 - 版本: main @ 4ae2317ddb22
 - 许可证: MIT（见本目录 LICENSE）
-- 更新日期: 2026-11-02
+- 更新日期: 2026-11-09
 - 本地改动: 无
