@@ -2,7 +2,7 @@
 
 - 来源: https://github.com/mattpocock/skills
 - 上游路径: skills/productivity/handoff
-- 版本: main @ 4ae2317ddb22
+- 版本: main @ 5863806dd4e1
 - 许可证: MIT（见本目录 LICENSE）
-- 更新日期: 2026-11-09
+- 更新日期: 2026-11-16
 - 本地改动: 无
