@@ -1,0 +1,6 @@
+# 本机私有数据。运行时的配置和名字缓存写在 ~/.config/slack-local/，这里只是兜底：
+# 旧版本或手工放进 skill 目录的 config.json、cache/ 不要入库
+config.json
+cache/
+__pycache__/
+.DS_Store

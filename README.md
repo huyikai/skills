@@ -37,6 +37,7 @@ git clone https://github.com/huyikai/skills && cd skills
 | Skill | 分类 | 来源 | 说明 |
 |-------|------|------|------|
 | quota-watch | workflow | 自研 | 巡检 AI API 订阅额度与余额，按周理想消耗曲线判定用量偏快偏慢，支持邮件与 macOS 通知 |
+| slack-local | productivity | 自研 | 用本机 Slack 桌面应用的登录会话读写 Slack（读消息和话题、发消息、回复、编辑、撤回、表情回应），不需要 Slack CLI、token 或管理员审批；仅 macOS |
 | grill-me | productivity | [mattpocock/skills](https://github.com/mattpocock/skills) | 拷问式访谈压测计划/设计，`/grill-me` 手动触发；依赖 grilling |
 | grilling | productivity | [mattpocock/skills](https://github.com/mattpocock/skills) | 同 grill-me，模型可主动调用 |
 | handoff | productivity | [mattpocock/skills](https://github.com/mattpocock/skills) | 把当前对话压缩成交接文档，便于另一个 agent 接手 |
