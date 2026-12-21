@@ -2,7 +2,7 @@
 
 - 来源: https://github.com/mattpocock/skills
 - 上游路径: skills/productivity/grill-me
-- 版本: main @ dc4eb4d7e5e8
+- 版本: main @ 6634aff3416b
 - 许可证: MIT（见本目录 LICENSE）
-- 更新日期: 2026-12-14
+- 更新日期: 2026-12-21
 - 本地改动: 无
